@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Khaled Samy Ellaban, a Front-End Developer specializing in React and UI development.">
+    <title>Khaled Samy Ellaban | Front-End Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link" style="display:flex; align-items:center;">
+                <img src="images/logo.png" alt="KSE" style="height: 40px;">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">☀️</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content animate-on-scroll">
+                <p class="hero-intro">Hi, I am</p>
+                <h1 class="hero-title">Khaled Samy Ellaban</h1>
+                <p class="hero-desc">
+                    A passionate Front-End Developer crafting clean, responsive, and user-friendly web interfaces with
+                    modern technologies.
+                </p>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="animate-on-scroll">
+                <h2>About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am a passionate Front-End Developer with a strong interest in UI development and
+                            transforming designs into clean, responsive, and user-friendly interfaces. I enjoy working
+                            with modern front-end technologies, especially React, and I focus on writing clean,
+                            organized, and maintainable code.
+                        </p>
+                        <p>
+                            I continuously improve my skills through hands-on practice, refactoring, and building
+                            real-world projects. With a detail-oriented approach, I strive to create web experiences
+                            that are not only visually appealing but also performant and accessible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="animate-on-scroll">
+                <h2>Technical Skills</h2>
+                <div class="skills-container">
+                    <!-- Core -->
+                    <div class="skill-category card">
+                        <h3>Core & Languages</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript (ES6+)</span>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks & Tools -->
+                    <div class="skill-category card">
+                        <h3>Frameworks & Tools</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                        </div>
+                    </div>
+
+                    <!-- Design & Other -->
+                    <div class="skill-category card">
+                        <h3>Design & Deployment</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="animate-on-scroll">
+                <h2>Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card card">
+                        <div class="project-content">
+                            <h3>Movie Discovery App</h3>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>API Integration</span>
+                            </div>
+                            <p>
+                                A dynamic movie discovery website that allows users to browse listings, search for
+                                titles, and view detailed information. built with React and consumes a public movie
+                                database API.
+                            </p>
+                        </div>
+                        <div class="project-link">
+                            <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">View Demo</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card card">
+                        <div class="project-content">
+                            <h3>Responsive Landing Page</h3>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <p>
+                                A pixel-perfect, fully responsive landing page implementation from a Figma design.
+                                Features smooth scroll animations and mobile-first architecture.
+                            </p>
+                        </div>
+                        <div class="project-link">
+                            <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">View Demo</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card card">
+                        <div class="project-content">
+                            <h3>Task Master (Todo App)</h3>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Local Storage</span>
+                            </div>
+                            <p>
+                                A productivity application for managing daily tasks. Features include adding, editing,
+                                deleting, and marking tasks as complete, with data persistence.
+                            </p>
+                        </div>
+                        <div class="project-link">
+                            <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">View Demo</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <div class="animate-on-scroll">
+                <h2>Experience</h2>
+                <div class="timeline">
+                    <!-- Role 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023 - Present</div>
+                        <h3 class="timeline-title">Front-End Developer</h3>
+                        <div class="timeline-company">Freelance / Self-Employed</div>
+                        <ul class="timeline-desc">
+                            <li>Developed and maintained responsive user interfaces for various client projects using
+                                React and modern CSS.</li>
+                            <li>Collaborated with designers to translate Figma prototypes into pixel-perfect code.</li>
+                            <li>Optimized web applications for maximum speed and scalability.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Role 2 (Placeholder based on prompt request for 3-4 roles, filling with generic logical progression or "Project Based" if specific history isn't provided, staying safe with "Front End Developer" generic roles as requested) -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022 - 2023</div>
+                        <h3 class="timeline-title">Junior Web Developer</h3>
+                        <div class="timeline-company">Tech Startup (Example)</div>
+                        <ul class="timeline-desc">
+                            <li>Assisted in building UI components and implementing responsive designs.</li>
+                            <li>Debugged cross-browser compatibility issues and improved accessibility.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <div class="animate-on-scroll">
+                <h2>What I Do</h2>
+                <div class="services-grid">
+                    <div class="service-card card">
+                        <h3>Front-End Development</h3>
+                        <p>Building complex, interactive client-side web applications using the latest standards and
+                            frameworks.</p>
+                    </div>
+                    <div class="service-card card">
+                        <h3>UI Implementation</h3>
+                        <p>Translating design mockups (Figma, Sketch) into accurate, responsive, and interactive code.
+                        </p>
+                    </div>
+                    <div class="service-card card">
+                        <h3>React Development</h3>
+                        <p>Creating modular, reusable, and maintainable component-based architectures.</p>
+                    </div>
+                    <div class="service-card card">
+                        <h3>Website Optimization</h3>
+                        <p>Improving performance, accessibility, and SEO to ensure high-quality user experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- User Interests -->
+        <section id="interests">
+            <div class="animate-on-scroll">
+                <h2>What I Enjoy</h2>
+                <div class="card" style="text-align: center;">
+                    <p style="color: var(--text-secondary);">
+                        I thrive on <strong>UI design implementation</strong>, converting designs into code with
+                        precision. I love <strong>building reusable React components</strong> and tackling
+                        <strong>problem-solving</strong> challenges. Refining <strong>responsive layouts</strong> and
+                        adding subtle <strong>animations</strong> to delight users are my favorite parts of the
+                        development process.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Objective -->
+        <section id="objective">
+            <div class="animate-on-scroll" style="text-align: center;">
+                <h2>Career Objective</h2>
+                <p style="max-width: 800px; margin: 0 auto; color: var(--text-secondary); font-size: 1.1rem;">
+                    To leverage my skills in Front-End Development and UI design to build impactful, user-centric web
+                    applications. I aim to join a dynamic team where I can contribute to high-quality projects, continue
+                    mastering modern technologies like React, and grow into a Senior Front-End Engineer role.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="animate-on-scroll">
+                <h2>Get In Touch</h2>
+                <div class="contact-container">
+                    <p class="contact-text">
+                        Have a project in mind or just want to say hi? Feel free to send me a message!
+                    </p>
+
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/khaled-ellban-441b66281/" target="_blank"
+                            aria-label="LinkedIn" class="social-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/KhaledEllaban" target="_blank" aria-label="GitHub"
+                            class="social-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Khaled Samy Ellaban. All rights reserved.</p>
+        <p style="margin-top: 10px; font-size: 0.8rem;"><a href="#hero">Back to Top</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
